@@ -1,0 +1,36 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>CALCULADORA IMC</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <main class="container">
+        <h1>CALCULADORA IMC</h1>
+        <div class="pedido">
+            <h2>Adicione seu peso</h2>
+            <input type="number" id="nome-produto" placeholder="Peso" step = "0.01" min = "0">
+            <input type="number" id="preco-produto" placeholder="Altura" step="0.01" min="0">
+
+            <p>SEU IMC: <span id="total"></span></p>
+
+            <button id="adicionar-produto">Calcular</button>
+
+            <button id="salvar-pedidos">Salvar Dados</button>
+        </div>
+
+        <!--<div class="carrinho">
+            <h2>Seu Carrinho</h2>
+            <ul id="lista-pedidos">                        </ul>
+            
+             
+
+        </div> 
+        -->
+
+    </main>
+    <script src="script.js"></script>
+</body>
+</html>
