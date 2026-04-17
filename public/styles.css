@@ -26,7 +26,7 @@ body {
 }
 
 h1 {
-    color: #d44f4f;
+    color: #f14e25;
     font-size: 3em;
     text-transform: uppercase;
     letter-spacing: 4px;
@@ -35,7 +35,7 @@ h1 {
 }
 
 .pedido, .carrinho {
-    background-color: rgba(3, 3, 3, 0.6);
+    background-color: rgb(94, 75, 75, 0.6);
     border-radius: 10px;
     padding: 25px;
     margin: 20px auto;

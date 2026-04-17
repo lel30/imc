@@ -6,3 +6,6 @@ npm init -y
 
 npm i nodemon  -> rodar o servidor ✅ 
 npm run dev
+
+
+espero que essa budega tenha upado 
